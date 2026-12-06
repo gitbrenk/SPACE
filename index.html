@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Invaders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>SPACE INVADERS</h1>
+    <div class="hud">
+      <span>SCORE <b id="score">0</b></span>
+      <span>LEVEL <b id="level">1</b></span>
+      <span>LIVES <b id="lives">3</b></span>
+    </div>
+    <div class="stage">
+      <canvas id="game" width="640" height="560"></canvas>
+      <div id="overlay">
+        <h2 id="overlay-title">SPACE INVADERS</h2>
+        <p id="overlay-text">← → or A / D to move · Space to fire · P to pause</p>
+        <button id="start">START</button>
+      </div>
+    </div>
+    <p class="hint">Touch: use the buttons below</p>
+    <div class="touch">
+      <button id="t-left">◀</button>
+      <button id="t-fire">FIRE</button>
+      <button id="t-right">▶</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
